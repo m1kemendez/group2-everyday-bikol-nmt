@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "private": true,
+  "release_url": "https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2",
+  "tag": "v1.0-group2",
+  "source_commit": "5d347fd7581651bb351820e06b4590fe4e1ec5a5",
+  "asset_url": "https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/download/v1.0-group2/Group2_LoRA_Adapter_v1.0.zip",
+  "asset_bytes": 24582118,
+  "asset_sha256": "8906b4762182ef1fe3fa7cfe7c1f9d79c40b919a11209befae6abbbb564480d9",
+  "github_digest": "sha256:8906b4762182ef1fe3fa7cfe7c1f9d79c40b919a11209befae6abbbb564480d9"
+}

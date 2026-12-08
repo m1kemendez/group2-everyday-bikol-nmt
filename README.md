@@ -2,6 +2,8 @@
 
 Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt (private; instructor access required).
 
+Submission report: [Group 2 capstone report](Group2_Mendez_Capstone_Report.docx). Adapter release: [v1.0-group2](https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2). Read [START_HERE.txt](START_HERE.txt) for the LMS steps and outstanding access/Colab checks.
+
 Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and a newly trained NLLB-200 LoRA adapter. The four directions are English to each dialect and each dialect to English.
 
 Training completed 15 epochs on a local RTX 4050; epoch 14 was selected by validation loss. Final evaluation contains 1,800 predictions across four directions and two model conditions. Southern-to-English BLEU increased from 10.035 to 31.462. The complete scores, latency measurements, 40 AI-assisted error annotations, notebook execution and actual-model app checks are in `results/`. The 300 ms target was met only for the shortest of three LoRA timing cases; no general accuracy or speed guarantee is claimed.

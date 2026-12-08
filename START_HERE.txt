@@ -1,0 +1,31 @@
+GROUP 2 SUBMISSION FILES
+
+Upload: Group2_Mendez_Capstone_Report.docx
+Paste this repository link in the LMS:
+https://github.com/m1kemendez/group2-everyday-bikol-nmt
+
+Adapter release:
+https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2
+
+The folder includes the report, 1,500 complete English/Southern/Northern triples,
+70/15/15 splits, source logs, trained adapter/tokenizer, code, executed notebook,
+eight metric rows, 1,800 test outputs, 40 AI-assisted annotations and app evidence.
+Training completed 15 epochs; epoch 14 was selected by validation loss.
+
+BEFORE FINAL LMS SUBMISSION
+1. Read the report and verify the cover. Only John Mike Mendez (2023-70766)
+   was supplied; add other members if Group 2 has any.
+2. The repository is PRIVATE. Give the instructor access and verify they can open it.
+3. The instruction asks for a clean Colab run. Local Windows clone/model checks
+   passed; Colab execution was not performed and is not claimed in the report.
+4. Original community collection/permission records were not supplied. The report
+   states this accurately. Confirm any required permission with the source/instructor.
+5. Upload the report, paste the repository link, submit and keep the LMS receipt.
+
+This package has not been submitted to the LMS. AI assistance is disclosed in
+Section 7.2. Annotations are AI assisted and have no independent speaker sign-off.
+
+RUN THE APP
+Follow README.md. Download the 2.46 GB official base separately; it is excluded
+from this archive. The saved adapter is about 9.46 MB. The package excludes local
+environments, base weights, runtime databases, checkpoints and Git credentials.

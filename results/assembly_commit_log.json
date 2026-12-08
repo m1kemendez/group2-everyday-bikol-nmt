@@ -1,0 +1,32 @@
+[
+  {
+    "commit": "a547aaa168db53bfbfa45cf91cd296cad9af7c06",
+    "date": "2026-12-09",
+    "message": "Freeze Group 2 everyday corpus, provenance and exact 70/15/15 splits",
+    "files": ".gitignore, data/, docs/, prepare_data.py, project_details.json, results/"
+  },
+  {
+    "commit": "f02e05c4344cca04610b16154756d1279b2e2380",
+    "date": "2026-12-09",
+    "message": "Add new LoRA training, four-direction evaluation, web API and portable file hashes",
+    "files": ".gitattributes, README.md, data/, docs/, download_base.py, evaluate.py, main.py, ml_runtime.py, nmt.py, requirements.txt, results/, static/, tests/, tokenizer/, train.py"
+  },
+  {
+    "commit": "71badbca66bdd0d5ac398c289ce7bf7bf277b4f8",
+    "date": "2026-12-09",
+    "message": "Link Group 2 private repository and make evaluation resumption protocol stable",
+    "files": "README.md, evaluate.py, project_details.json"
+  },
+  {
+    "commit": "745dbeec6f4dc6b0b4b98c11a8d243cf50352a79",
+    "date": "2026-12-09",
+    "message": "Record new 15-epoch Group 2 adapter, final four-direction evaluation and actual app checks",
+    "files": "README.md, adapter/, check_project.py, notebooks/, plot_results.py, requirements-lock.txt, requirements.txt, results/, start_new_run.py, train.py"
+  },
+  {
+    "commit": "5d347fd7581651bb351820e06b4590fe4e1ec5a5",
+    "date": "2026-12-09",
+    "message": "Document the trained adapter, directional scores and source limitations",
+    "files": "adapter/"
+  }
+]

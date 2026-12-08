@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "repository_url": "https://github.com/m1kemendez/group2-everyday-bikol-nmt",
+  "commit": "5d347fd7581651bb351820e06b4590fe4e1ec5a5",
+  "tracked_files_hashed": 82,
+  "elapsed_seconds": 21.48960959992837,
+  "checks": [
+    {
+      "command": "python check_project.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"corpus_rows\": 1500,\n  \"split_rows\": [\n    1050,\n    225,\n    225\n  ],\n  \"all_three_languages_complete_and_unique\": true,\n  \"leakage_intersections_zero\": true,\n  \"training_epochs\": 15,\n  \"best_epoch\": 14,\n  \"adapter_sha256_match\": true,\n  \"predictions\": 1800,\n  \"metric_rows\": 8,\n  \"all_metrics_independently_recomputed\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m pytest tests -q",
+      "exit_code": 0,
+      "stdout": "..                                                                       [100%]\n============================== warnings summary ===============================\n..\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\John\\Documents\\Codex\\2026-11-27\\her\\work\\group2_runtime\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2 passed, 1 warning in 0.53s\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m pip check",
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  ],
+  "actual_clone_inference": {
+    "translated_text": "How are you?",
+    "confidence_score": 0.97395259141922,
+    "source_tokens": 10,
+    "output_tokens": 7,
+    "inference_latency_ms": 533.6884999414906,
+    "batch_size": 1
+  },
+  "summary": "Actual private GitHub clone on Windows; all tracked file hashes matched the committed source. Data/model checks, two API unit tests, pip dependency check and a fresh model inference passed using the prepared isolated Python environment and verified local base. Dependencies were not reinstalled in a second environment.",
+  "colab_execution": false
+}
