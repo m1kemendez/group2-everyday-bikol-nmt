@@ -20,6 +20,7 @@ def main():
     engine=Engine(args.base_model);protocol={'test_sha256':nmt.sha(nmt.ROOT/'data/splits/test.csv'),
       'adapter_sha256':nmt.sha(nmt.ROOT/'adapter/adapter_model.safetensors'),'num_beams':1,'max_new_tokens':128,
       'batch_size':args.batch_size,'proxies':nmt.PROXIES,'directions':nmt.DIRECTIONS}
+    protocol=json.loads(json.dumps(protocol))
     protocol_file=results/'evaluation_protocol.json'
     if protocol_file.exists() and json.loads(protocol_file.read_text())!=protocol:raise ValueError('An interrupted evaluation has a different protocol.')
     write_json(protocol_file,protocol)

@@ -1,5 +1,7 @@
 # Group 2: Everyday Bikol NMT
 
+Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt (private; instructor access required).
+
 Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and prepares a project-specific NLLB-200 LoRA experiment. The four directions are English to each dialect and each dialect to English.
 
 Current preparation status is recorded in `results/`. Do not describe training or evaluation as complete until their manifests confirm it.
