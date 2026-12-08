@@ -173,8 +173,8 @@
     },
     {
       "path": "notebooks/Colab_Submission_Check.ipynb",
-      "bytes": 10450,
-      "sha256": "f503fa6b68be355702fe0d0c5c736f93f18e9dde4565c438645783233c99d2bf"
+      "bytes": 11144,
+      "sha256": "6b74cdfb454117da53ace3cf387825578fd488ef85b660f7c65d769211dddb12"
     },
     {
       "path": "notebooks/Group2_Everyday_Bikol_NMT.ipynb",
@@ -238,8 +238,8 @@
     },
     {
       "path": "results/colab_check_preparation.json",
-      "bytes": 277,
-      "sha256": "64098952ea697fc64dc9a27b9e6d9bf4dd63e730f86a00c70822efe8f3bf20cc"
+      "bytes": 517,
+      "sha256": "da45f5ccc54f1b49ae92bdb64022514915c7fd3f1b819b47c21fe635952c5a45"
     },
     {
       "path": "results/data_manifest.json",

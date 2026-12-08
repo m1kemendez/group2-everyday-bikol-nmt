@@ -1,8 +1,10 @@
 {
-  "status": "PREPARED_NOT_EXECUTED",
+  "status": "REVISED_COLAB_VERIFICATION_PENDING",
   "notebook": "Colab_Submission_Check.ipynb",
   "code_cells_syntax_checked": 5,
-  "sha256": "f503fa6b68be355702fe0d0c5c736f93f18e9dde4565c438645783233c99d2bf",
-  "colab_execution": false,
+  "sha256": "6b74cdfb454117da53ace3cf387825578fd488ef85b660f7c65d769211dddb12",
+  "colab_verification_complete": false,
+  "reported_attempt": "User screenshot shows a failed virtual-environment creation step; root stderr was not visible.",
+  "revision": "Skip pip bootstrap with --without-pip; capture and print setup diagnostics.",
   "actual_colab_results_available": false
 }
