@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "receipt_sha256": "f038fab764009994f9c40db40cbdf60a58cdb3106edfb48c81bc70d3eb0c485c",
+  "completed_utc": "2026-12-08T23:41:28.362037+00:00",
+  "tested_source_commit": "b7616299ee5e8fdedc6c5c2c773902273562fc9b",
+  "tested_package_sha256": "556075316f29784022e05b8240fa92a325e6825a55d41814f0dc86ffa4bc53ad",
+  "tested_manifest_sha256": "2648eaa406ded6a3e7ab4312033a7a3440e8744e4c3071cf9dba29c7d5afeae8",
+  "adapter_sha256_match": true,
+  "all_recorded_commands_exit_zero": true,
+  "independent_metric_recomputation_passed": true,
+  "reconstructed_split_hashes_match": true,
+  "base_checksum_verified": true,
+  "actual_translation_http_status": 200,
+  "actual_feedback_http_status": 201,
+  "device": "cpu",
+  "python": "3.13.18",
+  "full_training_repeated": false,
+  "notebook_source_updated_after_uploaded_package": [
+    "notebooks/Colab_Submission_Check.ipynb",
+    "results/colab_check_preparation.json"
+  ],
+  "executed_notebook_download_received": false,
+  "scope": "Receipt and supplied Colab screenshots checked for consistency against the recorded frozen experiment; not a signed third-party attestation. The submitted primary notebook was executed locally; the exact edited Colab notebook has not been downloaded.",
+  "dependency_warning_scope": "pip logged compatibility warnings for inherited preinstalled Colab packages. Project installation returned zero, and recorded project tests and actual inference passed. A clean global pip-check result is not claimed.",
+  "report_summary": "Windows private-clone checks passed. On 9 December 2026, Colab CPU/Python 3.13.18 passed package-hash checks, metric recomputation, two API tests, split reconstruction, base checksum verification, actual translation and feedback. Setup required --without-pip. Full training was not repeated on Colab. Evidence: results/colab_run/ and results/colab_verification_check.json."
+}

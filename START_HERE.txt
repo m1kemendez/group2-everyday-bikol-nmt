@@ -16,13 +16,14 @@ BEFORE FINAL LMS SUBMISSION
 1. Read the report and verify the cover. Only John Mike Mendez (2023-70766)
    was supplied; add other members if Group 2 has any.
 2. The repository is PRIVATE. Give the instructor access and verify they can open it.
-3. The instruction asks for a clean Colab run. Local Windows clone/model checks
-   passed; Colab execution was not performed and is not claimed in the report.
-   A check notebook is now ready: notebooks/Colab_Submission_Check.ipynb.
-   Upload it to Colab, choose Runtime > Run all, and upload this submission ZIP
-   when prompted. Keep its generated JSON receipt and executed notebook outputs.
-   No GitHub token or Drive mount is needed. If Colab remains unavailable, ask
-   the instructor whether the documented local checks can be accepted instead.
+3. The Colab environment/application check PASSED on 9 December 2026 (CPU).
+   The actual receipt and tested manifest are saved in results/colab_run/.
+   Verification details are in results/colab_verification_check.json.
+   Data splits, all eight metric rows, two API tests, the base checksum, an actual
+   translation and feedback passed. Setup needed --without-pip. Full training
+   was not repeated on Colab; the earlier local 15-epoch run is preserved.
+   The exact edited Colab notebook download has not been supplied. Its command
+   logs are in the receipt. The full primary code notebook was executed locally.
 4. Original community collection/permission records were not supplied. The report
    states this accurately. Confirm any required permission with the source/instructor.
 5. Upload the report, paste the repository link, submit and keep the LMS receipt.

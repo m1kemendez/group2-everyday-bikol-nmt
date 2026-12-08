@@ -1,10 +1,12 @@
 {
-  "status": "REVISED_COLAB_VERIFICATION_PENDING",
+  "status": "PRIOR_COLAB_RUN_VERIFIED",
   "notebook": "Colab_Submission_Check.ipynb",
   "code_cells_syntax_checked": 5,
-  "sha256": "6b74cdfb454117da53ace3cf387825578fd488ef85b660f7c65d769211dddb12",
-  "colab_verification_complete": false,
-  "reported_attempt": "User screenshot shows a failed virtual-environment creation step; root stderr was not visible.",
+  "sha256": "4d0fd2d6322e9142f432129037f5db6d413a43e8919db2131b815155fc0bfa11",
+  "colab_verification_complete": true,
+  "actual_colab_receipt": "results/colab_run/Group2_Colab_Verification.json",
+  "verification_details": "results/colab_verification_check.json",
+  "this_notebook_revision_has_downloaded_execution_outputs": false,
   "revision": "Skip pip bootstrap with --without-pip; capture and print setup diagnostics.",
-  "actual_colab_results_available": false
+  "actual_colab_results_available": true
 }

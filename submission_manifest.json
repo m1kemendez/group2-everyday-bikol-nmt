@@ -142,6 +142,11 @@
       "sha256": "522c99b32099df07627de25c1908d129ae32dc52662c0f6ce888f384a63dab51"
     },
     {
+      "path": "docs/translation_contributor_statement.json",
+      "bytes": 632,
+      "sha256": "adf9ffe868196248acfbb13abb0ce9ea1c70eb9f7b02317b48ed4dd3a8cd950b"
+    },
+    {
       "path": "download_base.py",
       "bytes": 645,
       "sha256": "d8cd167d5c6743fc9ee9e1274a3cafda745d80872bc2e78a303173b07712b56a"
@@ -153,8 +158,8 @@
     },
     {
       "path": "Group2_Mendez_Capstone_Report.docx",
-      "bytes": 220363,
-      "sha256": "dbe433333837db1aba5c6f0d2f081f8b19586eb0681ebb94abd1422db8173425"
+      "bytes": 220470,
+      "sha256": "1c18207eb454a4abc11ae8415196d7f9915b625271a4a62e65459286f2884bf6"
     },
     {
       "path": "main.py",
@@ -173,8 +178,8 @@
     },
     {
       "path": "notebooks/Colab_Submission_Check.ipynb",
-      "bytes": 11144,
-      "sha256": "6b74cdfb454117da53ace3cf387825578fd488ef85b660f7c65d769211dddb12"
+      "bytes": 11403,
+      "sha256": "4d0fd2d6322e9142f432129037f5db6d413a43e8919db2131b815155fc0bfa11"
     },
     {
       "path": "notebooks/Group2_Everyday_Bikol_NMT.ipynb",
@@ -193,13 +198,13 @@
     },
     {
       "path": "project_details.json",
-      "bytes": 554,
-      "sha256": "f822ce5144bd549112e1ace99416b8e9f8cb48adfa7e8e5da2a375a04ee9d5dc"
+      "bytes": 1266,
+      "sha256": "b7b55b653800261b85760d8f3ca6fcb71a5368ad1455e0d31ac7c48b29ca20d7"
     },
     {
       "path": "README.md",
-      "bytes": 9372,
-      "sha256": "ae7c81f74b9b8c1669fe73a2ea4070ca13124f5299519e3edc3e673aabe8358d"
+      "bytes": 10137,
+      "sha256": "bf9a7ae232f568ab96ab8c888f06e90abfd2d60f5276fe99a492cd2b2a6c8436"
     },
     {
       "path": "requirements-lock.txt",
@@ -238,8 +243,23 @@
     },
     {
       "path": "results/colab_check_preparation.json",
-      "bytes": 517,
-      "sha256": "da45f5ccc54f1b49ae92bdb64022514915c7fd3f1b819b47c21fe635952c5a45"
+      "bytes": 600,
+      "sha256": "99e5cf42dc40d6005a643fd199fae23fdad40dd9543c8743bf5bc6eca58277d1"
+    },
+    {
+      "path": "results/colab_run/Group2_Colab_Verification.json",
+      "bytes": 41177,
+      "sha256": "f038fab764009994f9c40db40cbdf60a58cdb3106edfb48c81bc70d3eb0c485c"
+    },
+    {
+      "path": "results/colab_run/tested_submission_manifest.json",
+      "bytes": 15305,
+      "sha256": "2648eaa406ded6a3e7ab4312033a7a3440e8744e4c3071cf9dba29c7d5afeae8"
+    },
+    {
+      "path": "results/colab_verification_check.json",
+      "bytes": 1918,
+      "sha256": "41a3603a42ae52805ed150a91fe1ddc02cd30cca3e4476b9c3a51575361d8c42"
     },
     {
       "path": "results/data_manifest.json",
@@ -343,8 +363,8 @@
     },
     {
       "path": "results/report_verification.json",
-      "bytes": 753,
-      "sha256": "7b399afdecd7658d61314c0207894878a87149df9d9f1292b14f9a6c0bf670fc"
+      "bytes": 791,
+      "sha256": "d52b6324194111c1cea1b0a566c3aa83e13c74aa117d1ff350d908021ea55af8"
     },
     {
       "path": "results/repository_access_check.json",
@@ -408,8 +428,8 @@
     },
     {
       "path": "START_HERE.txt",
-      "bytes": 2086,
-      "sha256": "5def878d72057f58882df11be41b436a41568b5d82d927356b339268c3e5b47c"
+      "bytes": 2152,
+      "sha256": "48a9ec33343c6bf6fb0e5ca3c82c2eb41610dd6dcef0f6bee78141296418f952"
     },
     {
       "path": "start_new_run.py",

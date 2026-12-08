@@ -2,7 +2,7 @@
 
 Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt (private; instructor access required).
 
-Submission report: [Group 2 capstone report](Group2_Mendez_Capstone_Report.docx). Adapter release: [v1.0-group2](https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2). Read [START_HERE.txt](START_HERE.txt) for the LMS steps and outstanding access/Colab checks.
+Submission report: [Group 2 capstone report](Group2_Mendez_Capstone_Report.docx). Adapter release: [v1.0-group2](https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2). Read [START_HERE.txt](START_HERE.txt) for the LMS steps and remaining instructor-access requirements.
 
 Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and a newly trained NLLB-200 LoRA adapter. The four directions are English to each dialect and each dialect to English.
 
@@ -91,10 +91,12 @@ ChatGPT/Codex assisted with data preparation, code, the notebook, error annotati
 
 ## LMS submission
 
-Upload `Group2_Mendez_Capstone_Report.docx` using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be shared with the instructor. The report links the adapter release, corpus, notebook and results. The cover uses the supplied member details; add any additional group members before submission. Local Windows reproduction checks are recorded; a clean Google Colab execution was not performed. Keep the LMS confirmation after you submit.
+Upload `Group2_Mendez_Capstone_Report.docx` using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be shared with the instructor. The report links the adapter release, corpus, notebook and results. The cover uses the supplied member details; add any additional group members before submission. Both local Windows checks and an actual Colab CPU verification are recorded. Keep the LMS confirmation after you submit.
 
 ### Colab environment check
 
 `notebooks/Colab_Submission_Check.ipynb` is prepared for a fresh Colab runtime. Upload that notebook to Colab, choose **Runtime > Run all**, and upload `Group2_Mendez_Submission.zip` when prompted. It installs project dependencies in a separate environment using Colab's PyTorch, verifies the package hashes and recorded metrics, reconstructs the data splits, downloads the pinned base, and tests the saved model through the API and feedback store. It requires no GitHub token or Drive mount. It does not repeat training or alter submitted predictions.
 
-Only after all cells succeed does it download `Group2_Colab_Verification.json`. Keep that receipt and the executed notebook outputs. The prepared notebook has been syntax checked locally; a real Colab run remains unverified until its actual receipt is available.
+An actual Colab CPU run completed on 9 December 2026 using Python 3.13.18 and PyTorch 2.14.1+cpu. The uploaded package's hashes, all eight metric rows, two API tests, reconstructed splits, base checksum, saved-adapter translation and feedback passed. The tested adapter hash matches this repository. Setup required the `--without-pip` environment fix. The receipt is in `results/colab_run/Group2_Colab_Verification.json`; `results/colab_verification_check.json` identifies the tested source commit and scope. Colab training was not repeated, and its CPU example latency does not replace the recorded local GPU latency table. pip logged compatibility warnings for inherited Colab packages; a clean global pip dependency check is not claimed.
+
+For a future run, keep the JSON receipt and executed notebook outputs after all cells succeed. The exact edited notebook from the completed Colab session has not been downloaded; the receipt contains its successful command logs. The submitted primary code notebook was separately executed locally.

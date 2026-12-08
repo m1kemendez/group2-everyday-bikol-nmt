@@ -1,23 +1,23 @@
 {
   "status": "PASS",
-  "report_sha256": "dbe433333837db1aba5c6f0d2f081f8b19586eb0681ebb94abd1422db8173425",
+  "report_sha256": "1c18207eb454a4abc11ae8415196d7f9915b625271a4a62e65459286f2884bf6",
   "rendered_pages": 35,
   "every_page_visually_reviewed": true,
-  "pages_reviewed_after_polishing": [
+  "pages_reviewed_after_Colab_update": [
+    1,
     2,
+    12
+  ],
+  "earlier_page_review_reused_only_for_identical_pixels": [
     3,
     4,
     5,
     6,
-    10,
-    11,
-    12
-  ],
-  "earlier_page_review_reused_only_for_identical_pixels": [
-    1,
     7,
     8,
     9,
+    10,
+    11,
     13,
     14,
     15,
@@ -45,6 +45,7 @@
   "notebook_code_lines_match": 721,
   "full_error_rows_match": 40,
   "native_hyperlinks": 12,
-  "prose_words": 2153,
-  "template_styles_preserved": true
+  "prose_words": 2183,
+  "template_styles_preserved": true,
+  "Colab_receipt_verified": true
 }
