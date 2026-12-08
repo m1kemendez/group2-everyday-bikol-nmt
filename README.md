@@ -1,0 +1,79 @@
+# Group 2: Everyday Bikol NMT
+
+Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and prepares a project-specific NLLB-200 LoRA experiment. The four directions are English to each dialect and each dialect to English.
+
+Current preparation status is recorded in `results/`. Do not describe training or evaluation as complete until their manifests confirm it.
+
+## Project contents
+
+- `data/cleaned_parallel_corpus.csv` and `.json`: all 1,500 complete triples.
+- `data/splits/`: 1,050 training, 225 validation and 225 test rows, seed 42.
+- `data/provenance.csv`, `docs/source_manifest.json`: row-level sourcing.
+- `data/sources/`: the supplied workbook inputs and shared corpus.
+- `prepare_data.py`: cleaning, frozen splits, leakage checks and vocabulary analysis.
+- `train.py`, `nmt.py`: fresh LoRA fine-tuning, checkpointing and tokenization.
+- `ml_runtime.py`, `main.py`, `static/index.html`: model inference, API, web interface and SQLite feedback.
+- `evaluate.py`: zero-shot versus LoRA evaluation in all four directions and measured latency.
+- `notebooks/Group2_Everyday_Bikol_NMT.ipynb`: reproducible workflow and full project code.
+- `results/`: actual logs and measurements, populated by the corresponding commands.
+
+## Set up
+
+Python 3.12 is recommended. Create an isolated environment, install a PyTorch build matching the machine, then install the other dependencies. Use the official selector at https://pytorch.org/get-started/locally/ for a different GPU or operating system.
+
+Windows with a compatible NVIDIA GPU:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe prepare_data.py
+.\.venv\Scripts\python.exe download_base.py
+.\.venv\Scripts\python.exe train.py --epochs 15 --batch-size 4 --accumulation 4
+.\.venv\Scripts\python.exe evaluate.py --batch-size 8
+.\.venv\Scripts\python.exe -m pytest tests -q
+.\.venv\Scripts\python.exe main.py
+```
+
+Open http://127.0.0.1:8000. API documentation is at http://127.0.0.1:8000/docs. The base weights are about 2.46 GB and are excluded from the repository. `BIKOL_BASE_MODEL` may point to an existing verified local base folder. Training uses 15 full epochs, AdamW, a linear schedule with 6% warmup, r=16, alpha=32, dropout=0.05 and q_proj/v_proj adapters. Best-validation weights are exported to `adapter/`.
+
+An interrupted training run can continue with the same arguments plus `--resume`. A checkpoint is accepted only when the recorded splits and settings match. The runtime checkpoint contains only this run's trainable matrices, optimizer, scheduler and RNG state. Never load an untrusted checkpoint.
+
+The CPU can run inference with a CPU PyTorch build, but full training is set to require CUDA. If GPU memory is insufficient, profile a fresh run with `--profile --batch-size 2 --accumulation 8` before training. Do not change batch size in the middle of a resumed run.
+
+## Corpus and experiment controls
+
+The workbook merge combined Southern and Northern translations by their English sentences. Later edits replaced incomplete rows, repeated translations and 333 less useful sentences with complete triples from the shared Pandan dataset. Final contributions are 1,097 workbook triples and 403 shared-corpus triples. These counts describe provenance, not independent native-speaker validation. No new dialect translations were invented during assembly.
+
+Cleaning retains diacritics in Unicode NFC, removes stray HTML/control characters and normalizes whitespace. No unverified spelling substitutions are applied. Exact normalized sentence intersections are checked in all three language columns. The Tagalog-Ugnayan treebank is a reference for vocabulary overlap only and is not included in model training. Its small size limits interpretation of the overlap percentage.
+
+NLLB does not provide native tokens for these two Catanduanes variants. This project explicitly uses the supported `tgl_Latn` token as a Tagalog proxy, with plain-text `[south]` and `[north]` tags to distinguish the desired dialect. English uses `eng_Latn`. The same convention and greedy decoding are used for baseline and adapter evaluation. This proxy is a limitation, not a claim of native Bikol coverage.
+
+Hyperparameters and checkpoints use the validation split. The held-out test split is reserved for the final baseline/adapter comparison. `evaluate.py` records every prediction, metric signatures, software versions and file hashes. It resumes an interrupted evaluation only under the same protocol, and refuses to overwrite a completed evaluation. No old group's adapter or metric table is presented as a result of this dataset.
+
+## API and feedback
+
+```json
+{"source_text":"Kumusta ka?","source_lang":"bcl_South","target_lang":"eng_Latn"}
+```
+
+POST this to `/api/v1/translate`. Success includes translated text, latency, token counts, a translation ID and a model score. The score is mean generated-token probability and is not translation accuracy. Feedback is linked to an actual translation ID and saved to `runtime/feedback.sqlite3` through `/api/v1/feedback`. Model-loading failures are reported; the app has no dictionary or fabricated-output fallback.
+
+## Attribution and disclosure
+
+Application structure is adapted from the earlier project assembled in this chat, with a new corpus, supported proxy-token strategy, fresh training/evaluation workflow and new results. Shared corpus material is attributed in the data manifest. Community collection dates and independent redistribution permissions were not supplied; obtain any required source permissions before wider publication. Keep this repository private unless its sharing conditions have been confirmed.
+
+ChatGPT/Codex helped merge and curate data, write/debug code, prepare the notebook, annotate errors and draft the report. The report's AI disclosure must remain accurate. Review its reflection and any error annotations against the group's experience. Current Git commits record actual assembly work; they do not represent earlier weeks of work.
+
+## Sources
+
+- NLLB model: https://huggingface.co/facebook/nllb-200-distilled-600M
+- NLLB usage: https://huggingface.co/docs/transformers/model_doc/nllb
+- LoRA: https://huggingface.co/docs/peft/main/package_reference/lora
+- PyTorch installation: https://pytorch.org/get-started/locally/
+- SacreBLEU: https://github.com/mjpost/sacrebleu
+- Tagalog reference: https://github.com/UniversalDependencies/UD_Tagalog-Ugnayan
+
+## LMS submission
+
+Submit the report using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be public or shared with the instructor. Keep adapter weights in a repository release or a permitted Hugging Face location and link it in the report. Fill and verify the group's cover details before submission; keep the LMS confirmation afterward.
