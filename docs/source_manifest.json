@@ -1,0 +1,36 @@
+{
+  "final_row_contributions": {
+    "Group 2 supplied workbooks / saved merge": 1097,
+    "Shared Pandan corpus": 403
+  },
+  "received_via": "User-shared files in this chat",
+  "collection_dates": "Not supplied",
+  "independent_community_permissions": "Not supplied",
+  "history": [
+    {
+      "stage": "Complete triples",
+      "replaced": 73
+    },
+    {
+      "stage": "Everyday sentence priorities",
+      "replaced": 333
+    }
+  ],
+  "raw_source_hashes": [
+    {
+      "file": "Merged_Northern_Southern_Dataset.xlsx",
+      "sha256": "a27f6b8d168e1e1a323cc8a73b9b8af28be4a1ee54d7e9a82d1f6f66a002f275",
+      "role": "Current merged workbook"
+    },
+    {
+      "file": "cleaned_parallel_corpus.csv",
+      "sha256": "80f159ab2e3b1481d0ce90af0cf3f33ef6e51ff3123aa121cc53d80724205aa9",
+      "role": "Replacement triples"
+    },
+    {
+      "file": "flagged_rows_for_review.csv",
+      "sha256": "1b9a4b5f8d41bd9a7ee94d2a519645c751e01a7e29469a7d8cc75476758b9250",
+      "role": "Excluded flagged source rows"
+    }
+  ]
+}

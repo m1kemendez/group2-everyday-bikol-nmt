@@ -1,0 +1,10 @@
+{
+  "sentences": 94,
+  "tokens": 855,
+  "types": 344,
+  "ttr": 0.4023391812865497,
+  "mean_tokens": 9.095744680851064,
+  "median_tokens": 9.0,
+  "min_tokens": 2,
+  "max_tokens": 19
+}

@@ -1,0 +1,10 @@
+language,first_split,second_split,shared_sentences
+english,train,val,0
+english,train,test,0
+english,val,test,0
+southern,train,val,0
+southern,train,test,0
+southern,val,test,0
+northern,train,val,0
+northern,train,test,0
+northern,val,test,0

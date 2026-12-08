@@ -1,0 +1,40 @@
+{
+  "corpus_rows": 1500,
+  "complete_triples": 1500,
+  "pairs_per_dialect": 1500,
+  "seed": 42,
+  "split_counts": {
+    "train": 1050,
+    "val": 225,
+    "test": 225
+  },
+  "split_shares": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "input_file": "Everyday_Northern_Southern_1500.xlsx",
+  "input_sha256": "87d599e3812dbb716afac792b583c2f7e2ebc31470ce536f8d62f4f6dfddee95",
+  "cleaned_csv_sha256": "6bbc5c31793868e1910fbf2a6c1835a458599fa6db113ae877bd7d6166f064cd",
+  "split_sha256": {
+    "train": "0214dc5eb82c349a4ed69f9bd318734fba10006a671d4ad2c33c7425dd3dfa66",
+    "val": "60fb4412e776e3fa3f980533e86d282311bcadebacbb6c82f672bddeef8669a8",
+    "test": "9b89a0cf658f8e19a05bebd82253963ab266c72500ef655af6413b9a5a17a266"
+  },
+  "normalization_changed_cells": {
+    "english": 0,
+    "southern": 1,
+    "northern": 1
+  },
+  "diacritics": "Unicode NFC retained; accents not removed",
+  "spelling": "No unverified spelling substitutions applied",
+  "duplicate_sentences_per_language": {
+    "english": 0,
+    "southern": 0,
+    "northern": 0
+  },
+  "all_split_intersections_zero": true,
+  "alignment_review_flags": 0,
+  "reference_only": "Tagalog reference is used for vocabulary overlap, never for model training",
+  "source_permissions": "Files supplied/shared in this chat. Independent community permissions were not supplied."
+}

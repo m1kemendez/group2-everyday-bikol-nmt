@@ -1,0 +1,4 @@
+language,sentences,tokens,types,ttr,mean_tokens,median_tokens,min_tokens,max_tokens,reference,reference_types,shared_types_with_tagalog,vocabulary_overlap_percent
+english,1500,9801,1805,0.1841648811345781,6.534,6.0,2,15,"UD Tagalog-Ugnayan, 94 sentences",344,9,0.4986149584487535
+southern,1500,9293,2314,0.24900462713870655,6.195333333333333,6.0,1,17,"UD Tagalog-Ugnayan, 94 sentences",344,90,3.8893690579083837
+northern,1500,9448,2253,0.23846316680779,6.298666666666667,6.0,1,24,"UD Tagalog-Ugnayan, 94 sentences",344,92,4.083444296493564

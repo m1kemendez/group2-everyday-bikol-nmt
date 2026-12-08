@@ -1,0 +1,15 @@
+{
+  "source_id": "ud_tagalog_ugnayan",
+  "role": "reference_only_vocabulary_overlap_not_Bikol_training_data",
+  "repository": "https://github.com/UniversalDependencies/UD_Tagalog-Ugnayan",
+  "commit": "24f7e0f25d803d399888ae99a31234da3010a158",
+  "retrieved": "2026-11-27",
+  "license": "CC BY-NC-SA 4.0",
+  "authors": "Angelina Aquino; University of the Philippines; guidance Franz de Leon and Mary Ann Bacolod",
+  "source_description": "DepEd educational fiction/nonfiction; manually annotated Tagalog treebank",
+  "sentence_count": 94,
+  "conllu_syntactic_word_rows": 1097,
+  "source_conllu_sha256": "f3b553de1eff4c0d0bbcd2e92aead10f242e2fe6173593c7f497d94ac9df3639",
+  "derived_reference_sha256": "d7358e9108369ad4e706ea949ad443c316328abe86cb15fa1730d1dbe0385317",
+  "preprocessing": "Extract # text = verbatim; one sentence per UTF-8 line. No English text_en used for overlap."
+}
