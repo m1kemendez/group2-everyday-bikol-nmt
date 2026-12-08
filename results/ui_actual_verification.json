@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "model_inference_tested": true,
+  "copy_pass": true,
+  "copy_scope": "Click resolved with Translation copied UI status. Browser automation virtual clipboard did not mirror the page clipboard, so paste/readback verification is not claimed.",
+  "feedback_pass": true,
+  "stale_response_pass": true,
+  "language_reset_pass": true,
+  "empty_input_pass": true,
+  "desktop_side_by_side_pass": true,
+  "narrow_stacked_layout_observed": true,
+  "source_text": "Binakal mo na ang mga kaipuhan?",
+  "actual_output": "Have you finished the requests already?",
+  "screenshots": [
+    "interface_actual.jpg",
+    "copy_actual.jpg",
+    "feedback_actual.jpg"
+  ],
+  "scope": "Actual local adapter and API; functionality checks, not linguistic accuracy validation."
+}

@@ -1,0 +1,7 @@
+model,target_input_tokens,actual_input_tokens,validation_id,source_text,runs,mean_latency_ms,median_latency_ms,min_latency_ms,max_latency_ms,within_300ms
+baseline,10,10,432,Masilam man an,5,147.8569000493735,146.52599999681115,139.8259000852704,161.34750004857779,True
+baseline,25,25,679,"pinadala ko pa sana sa email mo, hilingon mo ang inbox o spam folder.",5,295.6700800219551,297.3130999598652,280.3351000184193,312.5967000378296,True
+baseline,50,28,224,yu pwesto sa may laogan ang igwa ning pinakamarhay na daing ning pusit tas sila,5,304.06490000896156,297.22449998371303,296.2522000307217,314.9539999430999,False
+lora,10,10,432,Masilam man an,5,142.1525200130418,140.23260003887117,135.7148999813944,149.6894999872893,True
+lora,25,25,679,"pinadala ko pa sana sa email mo, hilingon mo ang inbox o spam folder.",5,332.40324000362307,333.0918999854475,326.9268999574706,338.3812999818474,False
+lora,50,28,224,yu pwesto sa may laogan ang igwa ning pinakamarhay na daing ning pusit tas sila,5,327.86597998347133,322.00240006204695,320.32599998638034,343.05329993367195,False

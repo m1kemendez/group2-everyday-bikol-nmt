@@ -1,0 +1,25 @@
+{
+  "request": {
+    "source_text": "Binakal mo na ang mga kaipuhan?",
+    "source_lang": "bcl_South",
+    "target_lang": "eng_Latn"
+  },
+  "response": {
+    "status": "success",
+    "translation_id": "93c05c71-711a-42a9-b524-bb2acfcfefb9",
+    "translated_text": "Have you finished the requests already?",
+    "confidence_score": 0.6242292523384094,
+    "source_tokens": 16,
+    "output_tokens": 11,
+    "inference_latency_ms": 381.4312000758946,
+    "batch_size": 1,
+    "confidence_description": "Mean generated-token probability; not probability of correct translation."
+  },
+  "http_status": 200,
+  "feedback_http_status": 201,
+  "feedback_response": {
+    "status": "success",
+    "feedback_id": 2
+  },
+  "base_url": "http://127.0.0.1:8000"
+}

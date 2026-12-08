@@ -1,6 +1,6 @@
 """Train a new 15-epoch LoRA adapter on this project's own frozen splits.
 
-python train.py --epochs 15 --batch-size 4 --accumulation 4
+python train.py --epochs 15 --batch-size 32 --accumulation 1
 An interrupted run resumes only when the dataset and training settings match.
 """
 from pathlib import Path
@@ -12,7 +12,7 @@ import nmt
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base-model');parser.add_argument('--epochs',type=int,default=15)
-    parser.add_argument('--batch-size',type=int,default=4);parser.add_argument('--accumulation',type=int,default=4)
+    parser.add_argument('--batch-size',type=int,default=32);parser.add_argument('--accumulation',type=int,default=1)
     parser.add_argument('--lr',type=float,default=3e-4);parser.add_argument('--seed',type=int,default=42)
     parser.add_argument('--max-length',type=int,default=128);parser.add_argument('--profile',action='store_true')
     parser.add_argument('--resume',action='store_true');args=parser.parse_args()
@@ -76,10 +76,13 @@ def main():
             if (index+1)%args.accumulation==0 or index+1==len(train_loader):
                 torch.nn.utils.clip_grad_norm_(parameters,1.0);optimizer.step();scheduler.step();optimizer.zero_grad(set_to_none=True);global_step+=1
             if (index+1)%100==0:print(f'Epoch {epoch}/{args.epochs}, batch {index+1}/{len(train_loader)}, loss {loss_sum/tokens:.4f}',flush=True)
-            if args.profile and index==7:
+            if args.profile and index==1:
+                if device=='cuda':torch.cuda.synchronize()
+                epoch_start=perf_counter()
+            if args.profile and index==9:
                 if device=='cuda':torch.cuda.synchronize()
                 elapsed=perf_counter()-epoch_start
-                record={**hardware,'profile_microbatches':8,'batch_size':args.batch_size,'seconds':elapsed,
+                record={**hardware,'profile_warmup_microbatches':2,'profile_microbatches':8,'batch_size':args.batch_size,'seconds':elapsed,
                   'estimated_training_minutes_excluding_validation':elapsed/8*len(train_loader)*args.epochs/60,
                   'peak_gpu_gb':torch.cuda.max_memory_allocated()/1024**3 if device=='cuda' else None}
                 nmt.dump(results/'training_profile.json',record);print(json.dumps(record,indent=2),flush=True);return

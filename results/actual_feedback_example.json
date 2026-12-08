@@ -1,0 +1,11 @@
+{
+  "feedback_test_count": 2,
+  "example": {
+    "source_text": "Binakal mo na ang mga kaipuhan?",
+    "output": "Have you finished the requests already?",
+    "timestamp": "2026-12-08T21:44:47.720925+00:00",
+    "category": "other",
+    "comment": "Functionality test of feedback storage; no linguistic error asserted."
+  },
+  "scope": "Actual-model functionality records; not independently confirmed translation errors."
+}

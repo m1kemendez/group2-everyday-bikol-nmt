@@ -1,0 +1,12 @@
+{
+  "rows": 40,
+  "distinct_test_ids": 40,
+  "categories": {
+    "meaning": 34,
+    "morphology": 4,
+    "untranslated_tokens": 2
+  },
+  "exact_prediction_matches": true,
+  "word_order_count": 0,
+  "scope": "Selected observed deviations, not error prevalence. No word-order error was forced into the log. AI-assisted annotations require speaker review for linguistic conclusions."
+}

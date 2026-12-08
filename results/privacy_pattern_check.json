@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "corpus_contact_pattern_counts": {
+    "email": 0,
+    "phone": 0
+  },
+  "credential_pattern_files": [],
+  "scope": "Email/Philippine mobile and common credential-pattern checks; not independent identity or source-permission validation."
+}

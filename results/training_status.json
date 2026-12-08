@@ -1,0 +1,8 @@
+{
+  "completed_epochs": 15,
+  "planned_epochs": 15,
+  "best_epoch": 14,
+  "best_val_loss": 2.078974803756658,
+  "elapsed_seconds_this_process": 740.4716325000627,
+  "complete": true
+}

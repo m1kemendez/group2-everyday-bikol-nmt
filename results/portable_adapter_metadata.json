@@ -1,0 +1,6 @@
+{
+  "scope": "Post-export metadata portability correction only. Base model path changed from local verified folder to official model ID and pinned revision. Learned tensors unchanged.",
+  "original_config_sha256": "895cb914fa00c41f92e0559c08100942f015d3ac992a18e1cadfaf0deca87f11",
+  "portable_config_sha256": "4990c9840ec227dff3d603bdb0be273fd30386db4c700798b5a79294d6d5dc73",
+  "adapter_sha256": "dfb5c8471cd6cdfd1827d9ad8c6f309afdfc4b8f24341c1d4f1a87a901f9c9e9"
+}

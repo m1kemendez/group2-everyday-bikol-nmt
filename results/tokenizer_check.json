@@ -1,0 +1,22 @@
+{
+  "proxy_tokens": {
+    "eng_Latn": 256047,
+    "tgl_Latn": 256174,
+    "bcl_Latn": 3
+  },
+  "unk_id": 3,
+  "train": {
+    "examples": 4200,
+    "max_tokens": {
+      "source": 44,
+      "target": 40
+    }
+  },
+  "val": {
+    "examples": 900,
+    "max_tokens": {
+      "source": 31,
+      "target": 27
+    }
+  }
+}

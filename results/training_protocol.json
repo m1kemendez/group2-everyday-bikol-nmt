@@ -1,0 +1,63 @@
+{
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "base_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "data_hashes": {
+    "train": "0214dc5eb82c349a4ed69f9bd318734fba10006a671d4ad2c33c7425dd3dfa66",
+    "val": "60fb4412e776e3fa3f980533e86d282311bcadebacbb6c82f672bddeef8669a8",
+    "test": "9b89a0cf658f8e19a05bebd82253963ab266c72500ef655af6413b9a5a17a266"
+  },
+  "epochs": 15,
+  "batch_size": 32,
+  "gradient_accumulation": 1,
+  "effective_batch_size": 32,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "max_length": 128,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "optimizer": "AdamW",
+  "schedule": "linear",
+  "warmup_steps": 119,
+  "total_optimizer_steps": 1980,
+  "directions": [
+    [
+      "bcl_South",
+      "eng_Latn"
+    ],
+    [
+      "bcl_North",
+      "eng_Latn"
+    ],
+    [
+      "eng_Latn",
+      "bcl_South"
+    ],
+    [
+      "eng_Latn",
+      "bcl_North"
+    ]
+  ],
+  "proxy_language_codes": {
+    "eng_Latn": "eng_Latn",
+    "bcl_South": "tgl_Latn",
+    "bcl_North": "tgl_Latn"
+  },
+  "train_examples": 4200,
+  "validation_examples": 900,
+  "max_token_lengths": {
+    "train": {
+      "source": 44,
+      "target": 40
+    },
+    "validation": {
+      "source": 31,
+      "target": 27
+    }
+  },
+  "trainable_parameters": 2359296
+}

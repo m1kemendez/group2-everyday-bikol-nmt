@@ -1,0 +1,16 @@
+{
+  "corpus_rows": 1500,
+  "split_rows": [
+    1050,
+    225,
+    225
+  ],
+  "all_three_languages_complete_and_unique": true,
+  "leakage_intersections_zero": true,
+  "training_epochs": 15,
+  "best_epoch": 14,
+  "adapter_sha256_match": true,
+  "predictions": 1800,
+  "metric_rows": 8,
+  "all_metrics_independently_recomputed": true
+}

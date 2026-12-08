@@ -1,0 +1,54 @@
+{
+  "protocol": {
+    "test_sha256": "9b89a0cf658f8e19a05bebd82253963ab266c72500ef655af6413b9a5a17a266",
+    "adapter_sha256": "dfb5c8471cd6cdfd1827d9ad8c6f309afdfc4b8f24341c1d4f1a87a901f9c9e9",
+    "num_beams": 1,
+    "max_new_tokens": 128,
+    "batch_size": 8,
+    "proxies": {
+      "eng_Latn": "eng_Latn",
+      "bcl_South": "tgl_Latn",
+      "bcl_North": "tgl_Latn"
+    },
+    "directions": [
+      [
+        "bcl_South",
+        "eng_Latn"
+      ],
+      [
+        "bcl_North",
+        "eng_Latn"
+      ],
+      [
+        "eng_Latn",
+        "bcl_South"
+      ],
+      [
+        "eng_Latn",
+        "bcl_North"
+      ]
+    ]
+  },
+  "hardware": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "peft": "0.18.1",
+    "sacrebleu": "2.6.0"
+  },
+  "conditions": 8,
+  "predictions": 1800,
+  "metric_rows": 8,
+  "completed_utc": "2026-12-08T21:42:06.651717+00:00",
+  "latency_scope": "Batch one, one warm-up, five measured repetitions; includes tokenization/generation/decoding and CUDA synchronization, excludes loading.",
+  "code_sha256": {
+    "nmt.py": "d75b33ecfbba043b402b926a8d26f9ed3e027b09b724a8cd17364478318ee76d",
+    "train.py": "d1300ddd7f6875629063180568716205ea3d5b7828c0ab986b16dea0f89c1f04",
+    "ml_runtime.py": "06fd3ffaa0f32326e3f319f36701b4762fa2510b5d8777d1f0f93bd560ef2306",
+    "evaluate.py": "99db39d136543d632d9d55fbb09f75bb76685130a6e38998e803ebcc64231dc8"
+  }
+}

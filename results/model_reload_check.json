@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "validation_id": "79",
+  "source_text": "Binakal mo na ang mga kaipuhan?",
+  "reference": "Did you already buy what's needed?",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "model_load_seconds": 9.265943299978971,
+  "actual_response": {
+    "translated_text": "Have you finished the requests already?",
+    "confidence_score": 0.6242292523384094,
+    "source_tokens": 16,
+    "output_tokens": 11,
+    "inference_latency_ms": 786.2101000500843,
+    "batch_size": 1
+  },
+  "adapter_sha256": "dfb5c8471cd6cdfd1827d9ad8c6f309afdfc4b8f24341c1d4f1a87a901f9c9e9",
+  "scope": "New inference process, fresh disk load, validation sentence; no test tuning."
+}

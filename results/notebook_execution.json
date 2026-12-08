@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Local Windows inspection and reconstruction cells; heavy training/evaluation switches False. CLI experiment evidence is preserved. No Colab execution claimed.",
+  "code_cells_executed": 20,
+  "errors": 0,
+  "elapsed_seconds": 6.692847000085749,
+  "embedded_source_sha256": {
+    "prepare_data.py": "6ce1bcdd0668e9ae1567f8cd47d76ee688c3daa654900efc30de9728db467210",
+    "nmt.py": "d75b33ecfbba043b402b926a8d26f9ed3e027b09b724a8cd17364478318ee76d",
+    "train.py": "d1300ddd7f6875629063180568716205ea3d5b7828c0ab986b16dea0f89c1f04",
+    "ml_runtime.py": "06fd3ffaa0f32326e3f319f36701b4762fa2510b5d8777d1f0f93bd560ef2306",
+    "main.py": "69c5ddecd13e641abf0fffd54ccc9ee0dde9ff89b017acf921fefbdef5be8897",
+    "evaluate.py": "99db39d136543d632d9d55fbb09f75bb76685130a6e38998e803ebcc64231dc8",
+    "download_base.py": "d8cd167d5c6743fc9ee9e1274a3cafda745d80872bc2e78a303173b07712b56a",
+    "plot_results.py": "b808ea6cc61cf975c1901ad4523651c536adf05b1300c5f2bc6654d33b8265f6",
+    "start_new_run.py": "505c02ff725df7fcf5be2cb8425dc233077968190e792fedea8dcc5d97730658",
+    "check_project.py": "416ca546d964e6bdd6c04d7930c3d6ead6d7ea61a524c6fa4d9af41b364bdd6a",
+    "tests/test_web.py": "a714207c9a113642cf71555562649426a6c551e7e8a12ec9aca2947cc2d3ec71",
+    "static/index.html": "c981977fc16d36270bc159d4ebfaceae56f28437edeabd10b17e941c93c8d50f",
+    "static/app.js": "f2c03085966f3e5c7c79f3b3f6678dd02ab0c7e0b1b68175f0f52ca9b9551dd8"
+  },
+  "notebook_sha256": "9a6a451bf242993ab63bc05667491246220a5ff800318d7447f98b19f62944a4"
+}

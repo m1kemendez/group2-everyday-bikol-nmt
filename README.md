@@ -2,9 +2,9 @@
 
 Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt (private; instructor access required).
 
-Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and prepares a project-specific NLLB-200 LoRA experiment. The four directions are English to each dialect and each dialect to English.
+Translation between English and Southern Catanduanes Bikol (Viracnon) or Northern Catanduanes Bikol (Pandan). The project uses a 1,500-row parallel corpus and a newly trained NLLB-200 LoRA adapter. The four directions are English to each dialect and each dialect to English.
 
-Current preparation status is recorded in `results/`. Do not describe training or evaluation as complete until their manifests confirm it.
+Training completed 15 epochs on a local RTX 4050; epoch 14 was selected by validation loss. Final evaluation contains 1,800 predictions across four directions and two model conditions. Southern-to-English BLEU increased from 10.035 to 31.462. The complete scores, latency measurements, 40 AI-assisted error annotations, notebook execution and actual-model app checks are in `results/`. The 300 ms target was met only for the shortest of three LoRA timing cases; no general accuracy or speed guarantee is claimed.
 
 ## Project contents
 
@@ -29,10 +29,8 @@ Windows with a compatible NVIDIA GPU:
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe prepare_data.py
 .\.venv\Scripts\python.exe download_base.py
-.\.venv\Scripts\python.exe train.py --epochs 15 --batch-size 4 --accumulation 4
-.\.venv\Scripts\python.exe evaluate.py --batch-size 8
+.\.venv\Scripts\python.exe check_project.py
 .\.venv\Scripts\python.exe -m pytest tests -q
 .\.venv\Scripts\python.exe main.py
 ```
@@ -40,6 +38,19 @@ py -3.12 -m venv .venv
 Open http://127.0.0.1:8000. API documentation is at http://127.0.0.1:8000/docs. The base weights are about 2.46 GB and are excluded from the repository. `BIKOL_BASE_MODEL` may point to an existing verified local base folder. Training uses 15 full epochs, AdamW, a linear schedule with 6% warmup, r=16, alpha=32, dropout=0.05 and q_proj/v_proj adapters. Best-validation weights are exported to `adapter/`.
 
 An interrupted training run can continue with the same arguments plus `--resume`. A checkpoint is accepted only when the recorded splits and settings match. The runtime checkpoint contains only this run's trainable matrices, optimizer, scheduler and RNG state. Never load an untrusted checkpoint.
+
+To reproduce training while preserving the submitted adapter/results, create a fresh experiment folder. Point it to the verified base that was already downloaded:
+
+```powershell
+$env:BIKOL_BASE_MODEL = (Resolve-Path runtime/base_model).Path
+.\.venv\Scripts\python.exe start_new_run.py --out runtime/reproduction
+.\.venv\Scripts\python.exe runtime/reproduction/prepare_data.py
+.\.venv\Scripts\python.exe runtime/reproduction/train.py --epochs 15 --batch-size 32 --accumulation 1
+.\.venv\Scripts\python.exe runtime/reproduction/evaluate.py --batch-size 8
+.\.venv\Scripts\python.exe runtime/reproduction/plot_results.py
+```
+
+The notebook provides the complete source and the equivalent reconstruction workflow. Its training and evaluation switches default to False so opening it cannot overwrite submitted evidence.
 
 The CPU can run inference with a CPU PyTorch build, but full training is set to require CUDA. If GPU memory is insufficient, profile a fresh run with `--profile --batch-size 2 --accumulation 8` before training. Do not change batch size in the middle of a resumed run.
 
@@ -78,4 +89,4 @@ ChatGPT/Codex helped merge and curate data, write/debug code, prepare the notebo
 
 ## LMS submission
 
-Submit the report using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be public or shared with the instructor. Keep adapter weights in a repository release or a permitted Hugging Face location and link it in the report. Fill and verify the group's cover details before submission; keep the LMS confirmation afterward.
+Upload `Group2_Mendez_Capstone_Report.docx` using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be shared with the instructor. The report links the adapter release, corpus, notebook and results. The cover uses the supplied member details; add any additional group members before submission. Local Windows reproduction checks are recorded; a clean Google Colab execution was not performed. Keep the LMS confirmation after you submit.

@@ -1,0 +1,30 @@
+{
+  "test_sha256": "9b89a0cf658f8e19a05bebd82253963ab266c72500ef655af6413b9a5a17a266",
+  "adapter_sha256": "dfb5c8471cd6cdfd1827d9ad8c6f309afdfc4b8f24341c1d4f1a87a901f9c9e9",
+  "num_beams": 1,
+  "max_new_tokens": 128,
+  "batch_size": 8,
+  "proxies": {
+    "eng_Latn": "eng_Latn",
+    "bcl_South": "tgl_Latn",
+    "bcl_North": "tgl_Latn"
+  },
+  "directions": [
+    [
+      "bcl_South",
+      "eng_Latn"
+    ],
+    [
+      "bcl_North",
+      "eng_Latn"
+    ],
+    [
+      "eng_Latn",
+      "bcl_South"
+    ],
+    [
+      "eng_Latn",
+      "bcl_North"
+    ]
+  ]
+}
