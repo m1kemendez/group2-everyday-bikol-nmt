@@ -18,6 +18,11 @@ BEFORE FINAL LMS SUBMISSION
 2. The repository is PRIVATE. Give the instructor access and verify they can open it.
 3. The instruction asks for a clean Colab run. Local Windows clone/model checks
    passed; Colab execution was not performed and is not claimed in the report.
+   A check notebook is now ready: notebooks/Colab_Submission_Check.ipynb.
+   Upload it to Colab, choose Runtime > Run all, and upload this submission ZIP
+   when prompted. Keep its generated JSON receipt and executed notebook outputs.
+   No GitHub token or Drive mount is needed. If Colab remains unavailable, ask
+   the instructor whether the documented local checks can be accepted instead.
 4. Original community collection/permission records were not supplied. The report
    states this accurately. Confirm any required permission with the source/instructor.
 5. Upload the report, paste the repository link, submit and keep the LMS receipt.

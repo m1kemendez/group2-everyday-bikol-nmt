@@ -153,8 +153,8 @@
     },
     {
       "path": "Group2_Mendez_Capstone_Report.docx",
-      "bytes": 220407,
-      "sha256": "4318cfd17d71863dff6990bbb385e712894d852c85a0e25b6fc5099371eed06a"
+      "bytes": 220363,
+      "sha256": "dbe433333837db1aba5c6f0d2f081f8b19586eb0681ebb94abd1422db8173425"
     },
     {
       "path": "main.py",
@@ -170,6 +170,11 @@
       "path": "nmt.py",
       "bytes": 3383,
       "sha256": "d75b33ecfbba043b402b926a8d26f9ed3e027b09b724a8cd17364478318ee76d"
+    },
+    {
+      "path": "notebooks/Colab_Submission_Check.ipynb",
+      "bytes": 10450,
+      "sha256": "f503fa6b68be355702fe0d0c5c736f93f18e9dde4565c438645783233c99d2bf"
     },
     {
       "path": "notebooks/Group2_Everyday_Bikol_NMT.ipynb",
@@ -193,8 +198,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8618,
-      "sha256": "9e59f14e961d623e85bf7ea818f582c00b33ed99b105a3f3ed7d82ab4e117dc7"
+      "bytes": 9372,
+      "sha256": "ae7c81f74b9b8c1669fe73a2ea4070ca13124f5299519e3edc3e673aabe8358d"
     },
     {
       "path": "requirements-lock.txt",
@@ -230,6 +235,11 @@
       "path": "results/base_verification.json",
       "bytes": 317,
       "sha256": "6970a164a0943ec671dc8f7ed347e902f40fdf72b58324235c85578e91fa7ace"
+    },
+    {
+      "path": "results/colab_check_preparation.json",
+      "bytes": 277,
+      "sha256": "64098952ea697fc64dc9a27b9e6d9bf4dd63e730f86a00c70822efe8f3bf20cc"
     },
     {
       "path": "results/data_manifest.json",
@@ -333,8 +343,13 @@
     },
     {
       "path": "results/report_verification.json",
-      "bytes": 556,
-      "sha256": "d2e78b017b3a1c1e11f4dfaf1fab20124b11d0074c3717420af85f6735bd28b1"
+      "bytes": 753,
+      "sha256": "7b399afdecd7658d61314c0207894878a87149df9d9f1292b14f9a6c0bf670fc"
+    },
+    {
+      "path": "results/repository_access_check.json",
+      "bytes": 301,
+      "sha256": "dcbd019dc80c0f3febe23fe36daf93a7dbc1d7bd816cb7e6adfd81a2e920a60c"
     },
     {
       "path": "results/sentence_length_distribution.csv",
@@ -393,8 +408,8 @@
     },
     {
       "path": "START_HERE.txt",
-      "bytes": 1688,
-      "sha256": "cb8c0adc0d0445dfb1b1398758bb977e18f289cd20b1db6f25d49a0bfaa29967"
+      "bytes": 2086,
+      "sha256": "5def878d72057f58882df11be41b436a41568b5d82d927356b339268c3e5b47c"
     },
     {
       "path": "start_new_run.py",

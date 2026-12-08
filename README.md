@@ -64,7 +64,7 @@ Cleaning retains diacritics in Unicode NFC, removes stray HTML/control character
 
 NLLB does not provide native tokens for these two Catanduanes variants. This project explicitly uses the supported `tgl_Latn` token as a Tagalog proxy, with plain-text `[south]` and `[north]` tags to distinguish the desired dialect. English uses `eng_Latn`. The same convention and greedy decoding are used for baseline and adapter evaluation. This proxy is a limitation, not a claim of native Bikol coverage.
 
-Hyperparameters and checkpoints use the validation split. The held-out test split is reserved for the final baseline/adapter comparison. `evaluate.py` records every prediction, metric signatures, software versions and file hashes. It resumes an interrupted evaluation only under the same protocol, and refuses to overwrite a completed evaluation. No old group's adapter or metric table is presented as a result of this dataset.
+Hyperparameters and checkpoints use the validation split. The held-out test split is reserved for the final baseline/adapter comparison. `evaluate.py` records every prediction, metric signatures, software versions and file hashes. It resumes an interrupted evaluation only under the same protocol, and refuses to overwrite a completed evaluation. The saved results come from the Group 2 training run.
 
 ## API and feedback
 
@@ -76,9 +76,9 @@ POST this to `/api/v1/translate`. Success includes translated text, latency, tok
 
 ## Attribution and disclosure
 
-Application structure is adapted from the earlier project assembled in this chat, with a new corpus, supported proxy-token strategy, fresh training/evaluation workflow and new results. Shared corpus material is attributed in the data manifest. Community collection dates and independent redistribution permissions were not supplied; obtain any required source permissions before wider publication. Keep this repository private unless its sharing conditions have been confirmed.
+The application structure builds on a previously assembled Bikol NMT prototype. Group 2 uses a new corpus, a supported proxy-token strategy, new training and newly measured results. Shared corpus material is credited in the data manifest. Original collection dates and written redistribution permissions were not included with the source files. Confirm the required permissions before wider distribution and keep the repository private until its sharing conditions are settled.
 
-ChatGPT/Codex helped merge and curate data, write/debug code, prepare the notebook, annotate errors and draft the report. The report's AI disclosure must remain accurate. Review its reflection and any error annotations against the group's experience. Current Git commits record actual assembly work; they do not represent earlier weeks of work.
+ChatGPT/Codex assisted with data preparation, code, the notebook, error annotations and report drafting, as recorded in Section 7.2. Review the reflection and annotations against the group's experience. The Git history records the actual dates of assembly, checks and packaging.
 
 ## Sources
 
@@ -92,3 +92,9 @@ ChatGPT/Codex helped merge and curate data, write/debug code, prepare the notebo
 ## LMS submission
 
 Upload `Group2_Mendez_Capstone_Report.docx` using the instructor's GroupName_Surnames filename pattern and paste the actual repository URL. The repository must be shared with the instructor. The report links the adapter release, corpus, notebook and results. The cover uses the supplied member details; add any additional group members before submission. Local Windows reproduction checks are recorded; a clean Google Colab execution was not performed. Keep the LMS confirmation after you submit.
+
+### Colab environment check
+
+`notebooks/Colab_Submission_Check.ipynb` is prepared for a fresh Colab runtime. Upload that notebook to Colab, choose **Runtime > Run all**, and upload `Group2_Mendez_Submission.zip` when prompted. It installs project dependencies in a separate environment using Colab's PyTorch, verifies the package hashes and recorded metrics, reconstructs the data splits, downloads the pinned base, and tests the saved model through the API and feedback store. It requires no GitHub token or Drive mount. It does not repeat training or alter submitted predictions.
+
+Only after all cells succeed does it download `Group2_Colab_Verification.json`. Keep that receipt and the executed notebook outputs. The prepared notebook has been syntax checked locally; a real Colab run remains unverified until its actual receipt is available.

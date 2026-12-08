@@ -1,0 +1,12 @@
+{
+  "status": "READ_SUCCESS",
+  "collaborators": [
+    {
+      "login": "m1kemendez",
+      "role": "admin"
+    }
+  ],
+  "pending_invitations": [],
+  "instructor_access_verified": false,
+  "action_needed": "Instructor GitHub username required before a read-access invitation can be sent."
+}
