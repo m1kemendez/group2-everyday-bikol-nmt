@@ -15,7 +15,7 @@ Completed checks
 
 Before uploading
 1. Check the names, IDs and other cover details.
-2. Give the instructor access to the private repository.
+2. The repository is public and opens without signing in.
 3. Complete the required source permission records; these have not been supplied.
 4. Upload the report, paste the repository link and save the LMS confirmation.
 
