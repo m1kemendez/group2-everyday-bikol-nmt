@@ -23,8 +23,8 @@
     },
     {
       "path": "adapter/README.md",
-      "bytes": 2986,
-      "sha256": "6b11a22a9a098fee0b98b7cbcd34e0ad0bd66971dbb4bf379b877ac7668ed5ba"
+      "bytes": 2897,
+      "sha256": "0aab535dc246b2c6751295f411d376a14f9f9c3bc11b23901d4b7f53ff5183db"
     },
     {
       "path": "adapter/run_manifest.json",
@@ -158,8 +158,8 @@
     },
     {
       "path": "Group2_Mendez_Capstone_Report.docx",
-      "bytes": 220470,
-      "sha256": "1c18207eb454a4abc11ae8415196d7f9915b625271a4a62e65459286f2884bf6"
+      "bytes": 220271,
+      "sha256": "e6cc14bf86f9fcd9b370fedbd2f5304f38d4f1a2da6692b30da4b20dbebf4d20"
     },
     {
       "path": "main.py",
@@ -178,13 +178,13 @@
     },
     {
       "path": "notebooks/Colab_Submission_Check.ipynb",
-      "bytes": 11403,
-      "sha256": "4d0fd2d6322e9142f432129037f5db6d413a43e8919db2131b815155fc0bfa11"
+      "bytes": 10524,
+      "sha256": "2b0c133d291b82d054bca0c4246a393c018f12dddf3e247f9427232da617e997"
     },
     {
       "path": "notebooks/Group2_Everyday_Bikol_NMT.ipynb",
-      "bytes": 90287,
-      "sha256": "9a6a451bf242993ab63bc05667491246220a5ff800318d7447f98b19f62944a4"
+      "bytes": 90550,
+      "sha256": "38b77c5ffa5685d721511b25467ef6709366cc015413e2bd75ccb73cda7f8ad9"
     },
     {
       "path": "plot_results.py",
@@ -203,8 +203,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10137,
-      "sha256": "bf9a7ae232f568ab96ab8c888f06e90abfd2d60f5276fe99a492cd2b2a6c8436"
+      "bytes": 7086,
+      "sha256": "74865238b645738a425069b646e4d164662b01b28ace2b03db2dd40329023fae"
     },
     {
       "path": "requirements-lock.txt",
@@ -243,8 +243,8 @@
     },
     {
       "path": "results/colab_check_preparation.json",
-      "bytes": 600,
-      "sha256": "99e5cf42dc40d6005a643fd199fae23fdad40dd9543c8743bf5bc6eca58277d1"
+      "bytes": 666,
+      "sha256": "fb7f5dabb40a6d8b0f7780ca77766e6fd8e82829402e35627fad3e1b688bc1aa"
     },
     {
       "path": "results/colab_run/Group2_Colab_Verification.json",
@@ -343,8 +343,8 @@
     },
     {
       "path": "results/notebook_execution.json",
-      "bytes": 1582,
-      "sha256": "b781a1fe2bdc0e5ee135964a45189204285a47aab504bd34a457290410e995dd"
+      "bytes": 1802,
+      "sha256": "bc33395d8cdb0fc55f10643060ff1db727521a21cc69b754525c4f1110e02f52"
     },
     {
       "path": "results/portable_adapter_metadata.json",
@@ -363,8 +363,8 @@
     },
     {
       "path": "results/report_verification.json",
-      "bytes": 791,
-      "sha256": "d52b6324194111c1cea1b0a566c3aa83e13c74aa117d1ff350d908021ea55af8"
+      "bytes": 793,
+      "sha256": "ee371e99c1c540e14cc75c4ade5949c8e60f261d789c3e5b82fa49edfe0a848b"
     },
     {
       "path": "results/repository_access_check.json",
@@ -428,8 +428,8 @@
     },
     {
       "path": "START_HERE.txt",
-      "bytes": 2152,
-      "sha256": "48a9ec33343c6bf6fb0e5ca3c82c2eb41610dd6dcef0f6bee78141296418f952"
+      "bytes": 1316,
+      "sha256": "f0bd5b83e2c04193b7a6297953625b750409bb3de37b012e706232b6a6f6c13c"
     },
     {
       "path": "start_new_run.py",

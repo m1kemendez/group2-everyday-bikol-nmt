@@ -19,5 +19,10 @@
     "static/index.html": "c981977fc16d36270bc159d4ebfaceae56f28437edeabd10b17e941c93c8d50f",
     "static/app.js": "f2c03085966f3e5c7c79f3b3f6678dd02ab0c7e0b1b68175f0f52ca9b9551dd8"
   },
-  "notebook_sha256": "9a6a451bf242993ab63bc05667491246220a5ff800318d7447f98b19f62944a4"
+  "notebook_sha256": "38b77c5ffa5685d721511b25467ef6709366cc015413e2bd75ccb73cda7f8ad9",
+  "original_executed_notebook_sha256": "9a6a451bf242993ab63bc05667491246220a5ff800318d7447f98b19f62944a4",
+  "documentation_update": {
+    "markdown_only": true,
+    "code_and_recorded_outputs_unchanged": true
+  }
 }

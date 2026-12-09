@@ -1,37 +1,26 @@
-GROUP 2 SUBMISSION FILES
+Submission checklist
 
-Upload: Group2_Mendez_Capstone_Report.docx
-Paste this repository link in the LMS:
-https://github.com/m1kemendez/group2-everyday-bikol-nmt
+Report: Group2_Mendez_Capstone_Report.docx
+Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt
+Adapter: https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2
 
-Adapter release:
-https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2
+The project folder contains the corpus and splits, source records, code, trained
+adapter and tokenizer, notebook, evaluation tables, error notes and application checks.
 
-The folder includes the report, 1,500 complete English/Southern/Northern triples,
-70/15/15 splits, source logs, trained adapter/tokenizer, code, executed notebook,
-eight metric rows, 1,800 test outputs, 40 AI-assisted annotations and app evidence.
-Training completed 15 epochs; epoch 14 was selected by validation loss.
+Completed checks
+- 1,500 complete sentence triples; 1,050/225/225 split; zero normalized overlap.
+- 15 training epochs on the local GPU; checkpoint selected at epoch 14.
+- Eight metric rows and 1,800 test outputs; 40 AI-assisted error annotations.
+- Local application tests and a Colab CPU check, with the run record in results/colab_run/.
 
-BEFORE FINAL LMS SUBMISSION
-1. Read the report and verify the cover. Only John Mike Mendez (2023-70766)
-   was supplied; add other members if Group 2 has any.
-2. The repository is PRIVATE. Give the instructor access and verify they can open it.
-3. The Colab environment/application check PASSED on 9 December 2026 (CPU).
-   The actual receipt and tested manifest are saved in results/colab_run/.
-   Verification details are in results/colab_verification_check.json.
-   Data splits, all eight metric rows, two API tests, the base checksum, an actual
-   translation and feedback passed. Setup needed --without-pip. Full training
-   was not repeated on Colab; the earlier local 15-epoch run is preserved.
-   The exact edited Colab notebook download has not been supplied. Its command
-   logs are in the receipt. The full primary code notebook was executed locally.
-4. Original community collection/permission records were not supplied. The report
-   states this accurately. Confirm any required permission with the source/instructor.
-5. Upload the report, paste the repository link, submit and keep the LMS receipt.
+Before uploading
+1. Check the names, IDs and other cover details.
+2. Give the instructor access to the private repository.
+3. Complete the required source permission records; these have not been supplied.
+4. Upload the report, paste the repository link and save the LMS confirmation.
 
-This package has not been submitted to the LMS. AI assistance is disclosed in
-Section 7.2. Annotations are AI assisted and have no independent speaker sign-off.
+LMS upload: pending.
 
-RUN THE APP
-Follow README.md. Download the 2.46 GB official base separately; it is excluded
-from this archive. The saved adapter is about 9.46 MB. The package excludes local
-environments, base weights, runtime databases, checkpoints and Git credentials.
+Run the application using the steps in README.md. The 2.46 GB base model is a
+separate download. The ZIP includes the adapter but excludes local environments,
+base weights, runtime databases and checkpoints. AI assistance is listed in Section 7.2.

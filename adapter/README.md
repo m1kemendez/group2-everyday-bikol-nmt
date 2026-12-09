@@ -36,4 +36,4 @@ This is an academic prototype for short everyday sentences. It still produces in
 
 The corpus combines supplied workbooks and shared Pandan material; source permissions for wider redistribution were not independently supplied. Keep this repository private pending permission and instructor access. The base model's card lists CC-BY-NC-4.0; consult its terms separately. No new permission for third-party corpus material is asserted here.
 
-Code structure was adapted from the earlier chat project, with new data, corrected supported proxy tokens, fresh learned weights and newly measured results. ChatGPT/Codex assistance with code, data preparation, annotations and reporting is disclosed in Section 7.2 of the report. No earlier group's adapter or scores are used.
+The application builds on an earlier Bikol NMT prototype. This adapter and its scores come from Group 2's training run. We used ChatGPT/Codex for code, data preparation, error annotations and report drafting, as described in Section 7.2.
