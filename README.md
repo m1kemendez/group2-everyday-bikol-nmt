@@ -6,7 +6,7 @@ We built a translator for short everyday sentences in English, Southern Catandua
 
 The model uses NLLB-200 distilled 600M with a LoRA adapter. Training ran for 15 epochs on an RTX 4050 laptop GPU. Epoch 14 had the lowest validation loss and was used for the final model.
 
-- [Report](Group2_Mendez_Capstone_Report.docx)
+- [Report](Group I-2_Mendez_Oclarino_Capstone_Report.docx)
 - [Adapter release](https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2)
 - [Full results](results/evaluation_metrics.csv)
 

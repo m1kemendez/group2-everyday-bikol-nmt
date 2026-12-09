@@ -157,9 +157,9 @@
       "sha256": "99db39d136543d632d9d55fbb09f75bb76685130a6e38998e803ebcc64231dc8"
     },
     {
-      "path": "Group2_Mendez_Capstone_Report.docx",
-      "bytes": 214042,
-      "sha256": "9cdd0b16ddfece09eaa72cca256149b5fd321835b2f139a15a8e37671c34e2db"
+      "path": "Group I-2_Mendez_Oclarino_Capstone_Report.docx",
+      "bytes": 256708,
+      "sha256": "0e981422133fd6f7178dac6c279529b117b4690932dae64b25aad8b26be0e801"
     },
     {
       "path": "main.py",
@@ -203,8 +203,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7086,
-      "sha256": "74865238b645738a425069b646e4d164662b01b28ace2b03db2dd40329023fae"
+      "bytes": 7098,
+      "sha256": "d6c4697cb75f3739cf711ed54f5c3cb4e77bdc142a718bb181b2645154e15de9"
     },
     {
       "path": "requirements-lock.txt",
@@ -363,8 +363,8 @@
     },
     {
       "path": "results/report_verification.json",
-      "bytes": 946,
-      "sha256": "5f0bc155e1f64ac04a5ed37a8feb306119cccc1b1bbbb14d8e7033148bdd87e7"
+      "bytes": 1240,
+      "sha256": "2471073749c38469b2fd38705ce732685d369b9a43d3974a3d55fb9756262541"
     },
     {
       "path": "results/repository_access_check.json",
@@ -428,8 +428,8 @@
     },
     {
       "path": "START_HERE.txt",
-      "bytes": 1317,
-      "sha256": "977ce8a21c1ba5fb00b3193624d0e3a48e82c0e588ecb0913c160a588f26651a"
+      "bytes": 1329,
+      "sha256": "d476e114385d767fbe9dc48838331d42f214153d6ebfed061a0883ebc7bef84c"
     },
     {
       "path": "start_new_run.py",

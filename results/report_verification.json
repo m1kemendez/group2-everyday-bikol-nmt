@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "report_sha256": "9cdd0b16ddfece09eaa72cca256149b5fd321835b2f139a15a8e37671c34e2db",
+  "report_sha256": "0e981422133fd6f7178dac6c279529b117b4690932dae64b25aad8b26be0e801",
   "rendered_pages": 35,
   "every_page_visually_reviewed": true,
   "pages_reviewed_after_wording_update": [
@@ -55,5 +55,12 @@
   "template_styles_preserved": true,
   "user_content_edits_preserved": true,
   "section_1_paragraphs": 1,
-  "Colab_receipt_verified": true
+  "Colab_receipt_verified": true,
+  "report": "Group I-2_Mendez_Oclarino_Capstone_Report.docx",
+  "saved_by": "Microsoft Office Word 16.0",
+  "created_in_new_blank_Word_document": true,
+  "paragraph_and_table_text_preserved": true,
+  "images_preserved": true,
+  "main_font": "Times New Roman",
+  "main_font_size_pt": 12
 }

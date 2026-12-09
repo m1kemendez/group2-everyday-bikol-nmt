@@ -1,6 +1,6 @@
 Submission checklist
 
-Report: Group2_Mendez_Capstone_Report.docx
+Report: Group I-2_Mendez_Oclarino_Capstone_Report.docx
 Repository: https://github.com/m1kemendez/group2-everyday-bikol-nmt
 Adapter: https://github.com/m1kemendez/group2-everyday-bikol-nmt/releases/tag/v1.0-group2
 
